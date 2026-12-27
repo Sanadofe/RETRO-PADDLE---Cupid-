@@ -2,6 +2,8 @@
 
 [![RETRO PADDLE](https://cupid.hackclub.com/api/games/dwg8q8sztk/thumbnail.png?v=3a6a6512d9e4)](https://cupid.hackclub.com/play/dwg8q8sztk)
 
+<img width="749" height="566" alt="image" src="https://github.com/user-attachments/assets/346db34d-f87f-46d1-b029-bd050988ed19" />
+
 I'm making a classic mini table tennis game, Player vs Computer.
 Its basically table tennis but 2D.
 
