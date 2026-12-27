@@ -2,8 +2,14 @@
 
 [![RETRO PADDLE](https://cupid.hackclub.com/api/games/dwg8q8sztk/thumbnail.png?v=3a6a6512d9e4)](https://cupid.hackclub.com/play/dwg8q8sztk)
 
-I'm making a classic Mini Pong, Player vs Computer.
-its basically ping pong but 2d "w" to move paddle up, and "s" to move paddle down.
+I'm making a classic mini table tennis game, Player vs Computer.
+Its basically table tennis but 2D.
+
+"W" to move paddle up, and "S" to move paddle down.
+
+"SPACE" to pause.
+
+When a winner is decided after reaching 5 points press "R" to reset the game.
 
 **[Play it on Cupid](https://cupid.hackclub.com/play/dwg8q8sztk)**
 
